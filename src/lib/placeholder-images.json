@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "A vibrant underwater scene with fish and coral.",
+      "imageUrl": "https://images.unsplash.com/photo-1623408998510-a52ef2fdb1fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx1bmRlcndhdGVyJTIwc2NlbmV8ZW58MHx8fHwxNzY4NTc4Mzk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "underwater scene"
+    },
+    {
+      "id": "2",
+      "description": "A magical forest with glowing mushrooms and trees.",
+      "imageUrl": "https://images.unsplash.com/photo-1622630285247-8ee379e1e3e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYWdpY2FsJTIwZm9yZXN0fGVufDB8fHx8MTc2ODU3ODM5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "magical forest"
+    },
+    {
+      "id": "3",
+      "description": "A group of happy monsters playing together.",
+      "imageUrl": "https://images.unsplash.com/photo-1580640611343-3f53b12a5b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYXBweSUyMG1vbnN0ZXJzfGVufDB8fHx8MTc2ODU3ODM5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy monsters"
+    },
+    {
+      "id": "4",
+      "description": "A brave knight on a quest to find a dragon.",
+      "imageUrl": "https://images.unsplash.com/photo-1667477603006-40e97d34afdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxrbmlnaHQlMjBkcmFnb258ZW58MHx8fHwxNzY4NTIyNjIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "knight dragon"
+    },
+    {
+      "id": "5",
+      "description": "A spaceship exploring a colorful galaxy.",
+      "imageUrl": "https://images.unsplash.com/photo-1538370965046-79c0d6907d47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzcGFjZSUyMGdhbGF4eXxlbnwwfHx8fDE3Njg1NTQyNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space galaxy"
+    },
+    {
+      "id": "6",
+      "description": "A secret garden filled with beautiful flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1609194059381-8f6d1d489e97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzZWNyZXQlMjBnYXJkZW58ZW58MHx8fHwxNzY4NTE0NzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "secret garden"
+    },
+    {
+      "id": "7",
+      "description": "A friendly lion teaching other animals in the jungle.",
+      "imageUrl": "https://images.unsplash.com/photo-1566544496485-02b11e54229b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW5nbGUlMjBhbmltYWxzfGVufDB8fHx8MTc2ODUxMjA4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jungle animals"
+    },
+    {
+      "id": "8",
+      "description": "A child feeling joyful on a sunny day.",
+      "imageUrl": "https://images.unsplash.com/photo-1759131844551-482e7affa5d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqb3lmdWwlMjBjaGlsZHxlbnwwfHx8fDE3Njg1NzgzOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "joyful child"
+    },
+    {
+      "id": "9",
+      "description": "A quiet and calm blue landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1495312040802-a929cd14a6ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxtJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2ODU3NjQ4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calm landscape"
+    },
+    {
+      "id": "10",
+      "description": "A farm with various animals like cows, pigs, and chickens.",
+      "imageUrl": "https://images.unsplash.com/photo-1569858241634-5aee6e47091a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYXJtJTIwYW5pbWFsc3xlbnwwfHx8fDE3Njg1NzgzOTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farm animals"
+    }
+  ]
 }
